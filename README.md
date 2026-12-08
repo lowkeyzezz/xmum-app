@@ -13,3 +13,4 @@ curl -fsSL https://github.com/lowkeyzezz/xmum-app/releases/latest/download/launc
 ```
 
 You need the access code you were given. `accounts.dat` is encrypted.
+a
